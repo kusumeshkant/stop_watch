@@ -32,3 +32,4 @@ flutter:
   #       - asset: assets/fonts/CustomFont-Regular.ttf
 #       - asset: assets/fonts/CustomFont-Bold.ttf
 #         weight: 700
+
